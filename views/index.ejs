@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>202245027 포트폴리오</title>
+</head>
+<body>
+    <h1>202245027 최진호 포트폴리오입니다.</h1>
+    <hr>
+    
+    <h2>📂 내 프로젝트 목록</h2>
+    
+    <ul>
+        <% if (projects.length === 0) { %>
+            <li>등록된 프로젝트가 없습니다.</li>
+        <% } else { %>
+            <% projects.forEach(function(item) { %>
+                <li>
+                    <h3><%= item.title %></h3>
+                    <p><%= item.description %></p>
+                    <a href="<%= item.site_url %>" target="_blank">사이트 바로가기</a>
+                </li>
+                <br>
+            <% }); %>
+        <% } %>
+    </ul>
+</body>
+</html>
